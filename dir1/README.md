@@ -4,5 +4,6 @@ some init info
 test code citation:
 > first line \
 > second line \
-> third line \
+> third line
 
+Next normal text
